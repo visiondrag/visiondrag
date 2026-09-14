@@ -28,8 +28,8 @@ I enjoy moving between research and engineering—from exploring new model capab
 - **Large Language Models (LLMs)** — reasoning, tool use, retrieval, and adaptation
 - **Vision-Language Models (VLMs)** — multimodal understanding and visual reasoning
 - **Vision-Language-Action Models (VLAs)** — connecting perception and language to action
-- **AI Agents** — planning, memory, orchestration, and multi-agent systems
-- **Embodied AI** — intelligent systems that interact with simulated and physical environments
+- **AI Agents** — planning, memory, orchestration, and multi-agent systems (Computer-use agents)
+- **Embodied AI** — intelligent systems that interact with simulated and physical environments (Self-driving car)
 - **AI for Space Exploration** — autonomous perception, reasoning, and action in challenging environments
 
 ## Tech Stack
