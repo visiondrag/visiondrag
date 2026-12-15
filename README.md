@@ -2,7 +2,7 @@
 
 <img src="./images/embodied-ai-space-banner.png" alt="Embodied AI agent exploring an off-world environment" width="100%" />
 
-# Hi, I'm Viet Nguyen 👋
+# Hi, I'm Quoc-Viet Nguyen 👋
 
 ### AI Researcher & Engineer
 
